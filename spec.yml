@@ -27,10 +27,10 @@ spec:
           #^^^
           #We did not need resource limitations.
     #CONECT TO THE POD HERE PT 2
-    volumes:
-      - name: data
-        persistentVolumeClaim:
-          claimName: fsuvius-data # use name from PersistentVolumeClaim
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: fsuvius-data # use name from PersistentVolumeClaim
     #^^^
 ---
 apiVersion: v1
